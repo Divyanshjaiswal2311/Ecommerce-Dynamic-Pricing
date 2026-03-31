@@ -1,0 +1,8 @@
+﻿git : error: unable to delete 'master': remote ref does not exist
+At line:1 char:57
++ ... stormProjects\untitled"; git push origin --delete master 2>&1 | Out-F ...
++                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (error: unable t... does not exist:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+error: failed to push some refs to 'https://github.com/Divyanshjaiswal2311/Ecommerce-Dynamic-Pricing.git'

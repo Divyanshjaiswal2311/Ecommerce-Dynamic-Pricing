@@ -1,0 +1,13 @@
+﻿git : remote: error: Trace: 7714914424d31ef97d2753c5fd5035998e964e5cafc0a0dbf886a709a6bc1265        
+At line:1 char:57
++ ... ormProjects\untitled"; git push -u origin master --force 2>&1 | Out-F ...
++                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (remote: error: ...6bc1265        :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+remote: error: See https://gh.io/lfs for more information.        
+remote: error: File frontend/node_modules/@next/swc-win32-x64-msvc/next-swc.win32-x64-msvc.node is 129.57 MB; this exceeds GitHub's file size limit of 100.00 MB        
+remote: error: GH001: Large files detected. You may want to try Git Large File Storage - https://git-lfs.github.com.        
+To https://github.com/Divyanshjaiswal2311/Ecommerce-Dynamic-Pricing.git
+ ! [remote rejected]   master -> master (pre-receive hook declined)
+error: failed to push some refs to 'https://github.com/Divyanshjaiswal2311/Ecommerce-Dynamic-Pricing.git'

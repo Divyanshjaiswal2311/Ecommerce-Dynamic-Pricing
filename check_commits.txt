@@ -1,0 +1,7 @@
+﻿git : fatal: your current branch 'master' does not have any commits yet
+At line:1 char:57
++ ... ce Jaiswal\WebstormProjects\untitled"; git log --oneline 2>&1 | Out-F ...
++                                            ~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (fatal: your cur...any commits yet:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
